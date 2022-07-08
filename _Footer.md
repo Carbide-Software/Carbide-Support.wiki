@@ -1,0 +1,1 @@
+© Copyright Carbide Software Inc. 2022
